@@ -1,0 +1,6 @@
+BOT_TOKEN=8767008872:AAGJLPXu9Z3feghbmOvW68-hKi6ttMQfG_c
+MONGODB_URI=mongodb+srv://ajaykidile19_db_user:7LeLccbdhO5Xe4rq@sukuna.giyavrc.mongodb.net/?appName=Sukuna
+DATABASE_NAME=@ajaykidile
+API_URL=https://your-api-domain.com
+API_KEY=your_api_key_here
+ADMIN_IDS=8794888361
